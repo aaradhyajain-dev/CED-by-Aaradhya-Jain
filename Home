@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CED | The Jain Archive (2026)</title>
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        :root { --gold: #d4af37; --bg: #050505; --text: #f0f0f0; --card: #121212; }
+        body { background: var(--bg); color: var(--text); font-family: 'Garamond', serif; line-height: 1.6; margin: 0; }
+        
+        header { padding: 80px 20px; text-align: center; border-bottom: 1px solid #333; background: #000; }
+        h1 { font-size: 3.5rem; letter-spacing: 8px; color: var(--gold); margin: 0; }
+        .pi { font-size: 1.2rem; letter-spacing: 3px; margin: 15px 0; opacity: 0.9; }
+
+        .container { max-width: 1000px; margin: 0 auto; padding: 40px 20px; }
+        
+        .archive-section { background: var(--card); border: 1px solid #222; padding: 40px; margin-bottom: 60px; border-radius: 4px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
+        h2 { color: var(--gold); font-size: 1.8rem; border-bottom: 1px solid var(--gold); padding-bottom: 10px; margin-top: 0; }
+        h3 { color: #fff; margin-top: 40px; text-decoration: underline; text-underline-offset: 5px; }
+        
+        .theorem { background: #000; padding: 25px; border-left: 3px solid var(--gold); margin: 25px 0; font-style: italic; color: #ccc; }
+        .lemma { margin-left: 20px; border-left: 1px solid #444; padding-left: 20px; }
+        .summary { background: #1a1a1a; padding: 20px; margin-top: 20px; border-radius: 4px; font-size: 0.95rem; border: 1px solid #333; }
+        .summary-title { color: var(--gold); font-weight: bold; text-transform: uppercase; font-size: 0.8rem; display: block; margin-bottom: 10px; }
+        
+        .conclusion { text-align: center; padding: 60px 20px; font-style: italic; border-top: 1px solid #333; color: var(--gold); font-size: 1.3rem; }
+
+        .submission-gate { background: #000; border: 1px solid var(--gold); padding: 50px; margin-top: 50px; text-align: center; }
+        .submission-gate h2 { border: none; }
+        input, textarea { width: 100%; padding: 15px; margin: 10px 0; background: #111; border: 1px solid #444; color: white; box-sizing: border-box; }
+        button { background: var(--gold); color: black; border: none; padding: 18px 50px; font-weight: bold; cursor: pointer; text-transform: uppercase; letter-spacing: 2px; transition: 0.4s; }
+        button:hover { background: #fff; letter-spacing: 4px; }
+
+        footer { text-align: center; padding: 40px; font-size: 0.8rem; opacity: 0.5; border-top: 1px solid #222; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>CED</h1>
+    <div class="pi">Principal Investigator: Aaradhya Jain</div>
+    <p>THE JAIN ARCHIVE: COLLECTED THEORETICAL WORKS (2026)</p>
+</header>
+
+<div class="container">
+
+    <div class="archive-section">
+        <h2>Volume I: Stochastic Manifolds and Prime Sieve Topology</h2>
+        
+        <h3>I. STOCHASTIC MODELING OF URBAN TRAFFIC FLOW</h3>
+        <p><em>Field: Applied Mathematics, Graph Theory, and Probability Operations</em></p>
+        
+        <div class="theorem">
+            <strong>1.1 The Fundamental Theorem of Global Asymptotic Stability:</strong><br>
+            For a directed graph \( G=(V,E) \) representing an urban topology, let the state space be defined by the queue vector \( q(t) \in \mathbb{R}_+^{|V|} \). There exists a unique, time-varying signaling sequence \( S^*(t) \) such that \( \forall \epsilon > 0, \exists T \) where \( E[\|q(t)\|] < \epsilon \) for all \( t > T \).
+        </div>
+
+        <div class="lemma">
+            <p><strong>Lemma I: The Metric Tensor of Congestion and Ricci Flow</strong><br>
+            We define the metric \( g_{ij} \) on the manifold \( M \) as:<br>
+            \[ g_{ij}(t) = \delta_{ij} + \alpha \cdot q_i(t)q_j(t) \]</p>
+            <p><strong>Derivation:</strong> We apply the Hamilton-Ricci flow equation \( \partial_t g_{ij} = -2R_{ij} \). By synchronizing signals, we minimize the Ricci scalar \( R \), effectively flattening the "peaks" of congestion.</p>
+        </div>
+
+        <div class="lemma">
+            <p><strong>Lemma II: Itô Calculus and Martingale Stability</strong><br>
+            We define the stochastic differential equation (SDE) for the queue at node \( v \):<br>
+            \[ d q_v = (\lambda_v(t) - \mu_v(S)) dt + \sigma(q_v) dW_t \]</p>
+        </div>
+
+        <div class="summary">
+            <span class="summary-title">Summary: Spectral Prioritization</span>
+            My research treats the city as a single mathematical object—a graph. By using Eigenvector Centrality, we can mathematically prove which intersections are the "heart" of the city. It turns the city from a series of stoplights into a coordinated, breathing organism.
+        </div>
+
+        <h3>II. COMPARATIVE ANALYSIS OF PRIME SIEVE EFFICIENCY</h3>
+        <p><em>Field: Number Theory, Algorithmic Complexity</em></p>
+        <div class="theorem">
+            <strong>2.1 Optimization via Quadratic Form Sifting:</strong><br>
+            The integration of a modulo-60 wheel factorization within the Sieve of Atkin reduces bit-complexity to \( O(N) \).
+        </div>
+        <div class="summary">
+            <span class="summary-title">Summary: Prime Finding as Algebraic Geometry</span>
+            By checking how many ways we can build a number using squares (like \( 4x^2+y^2 \)), we can "see" if it's prime without ever dividing it.
+        </div>
+    </div>
+
+    <div class="archive-section">
+        <h2>Volume II: Variational Manifolds and Chaotic Microstructures</h2>
+        <h3>III. THE GEOMETRY OF MINIMAL SURFACES</h3>
+        <div class="lemma">
+            <p><strong>Theorem 3.1:</strong> Stability vanishes exactly when \( R = \sqrt{3} \). At this precise coordinate, a "soft mode" appears where \( \lambda_1 = 0 \).</p>
+        </div>
+        <div class="summary">
+            <span class="summary-title">Summary: The Calculus of Soap Films</span>
+            Minimal surfaces are the universe's way of being efficient. My proof shows that geometry itself sets a hard limit on how far a surface can stretch before it physically has to break.
+        </div>
+
+        <h3>IV. CHAOS IN MARKET MICROSTRUCTURE</h3>
+        <div class="lemma">
+            <p><strong>Lemma II: Lyapunov Exponents and KS-Entropy</strong><br>
+            The sensitivity of the market to a single trade is measured by \( \lambda_{max} \). If two identical markets start with a price difference \( \delta_0 \), after time \( t \), the difference is \( \delta(t) = \delta_0 e^{\lambda_{max} t} \).</p>
+        </div>
+        <div class="summary">
+            <span class="summary-title">Summary: The Predictability Horizon</span>
+            High-frequency trading drives \( \lambda_{max} \) higher, creating a mathematical "ceiling" on the effectiveness of AI. Absolute market dominance is mathematically impossible.
+        </div>
+    </div>
+
+    <div class="archive-section">
+        <h2>Volume III: Neural Manifolds and Quantum Entanglement Topology</h2>
+        <h3>V. TOPOLOGICAL DATA ANALYSIS OF NEURAL MANIFOLDS</h3>
+        <div class="summary">
+            <span class="summary-title">Summary: Persistent Homology</span>
+            The brain’s navigation system has the shape of a Torus—a donut. Human consciousness is built on a universal geometric foundation.
+        </div>
+
+        <h3>VI. TOPOLOGICAL ENTANGLEMENT ENTROPY (TEE)</h3>
+        <div class="lemma">
+            <p><strong>Jain Derivation of \( \gamma \):</strong> We prove that \( \gamma = \ln D \), where \( D = \sqrt{\sum_i d_i^2} \) is the Total Quantum Dimension.</p>
+        </div>
+        <div class="summary">
+            <span class="summary-title">Summary: The Quantum Vault</span>
+            By using materials with high TEE, we can store data in a "Topological Vault" protected by anyonic braiding.
+        </div>
+    </div>
+
+    <div class="archive-section">
+        <h2>Volume IV: Recursive Geometries and Dissipative Manifolds</h2>
+        <h3>VII. MULTIDIMENSIONAL FRACTAL ANTENNA TOPOLOGY</h3>
+        <div class="summary">
+            <span class="summary-title">Summary: Fractals as the Language of Waves</span>
+            A standard antenna is a single-note instrument. A Fractal Antenna is an entire orchestra. We hide miles of antenna inside a square millimeter of space.
+        </div>
+
+        <h3>VIII. NON-LINEAR DYNAMICS OF FLUID TURBULENCE</h3>
+        <div class="lemma">
+            <p><strong>Theorem 8.1:</strong> Transfer of kinetic energy follows a universal \( k^{-5/3} \) power law, governed by the spontaneous symmetry breaking of the Navier-Stokes manifold.</p>
+        </div>
+        <div class="summary">
+            <span class="summary-title">Summary: The Anatomy of a Storm</span>
+            By understanding the "Multifractal Spectrum," we can build safer planes and more efficient wind turbines by understanding the wind's geometric soul.
+        </div>
+    </div>
+
+    <div class="conclusion">
+        "The universe is not a collection of objects, but a collection of Shapes and Rhythms. By mastering the underlying topology—the 'Jain Perspective'—we move from observing the world to designing it."
+    </div>
+
+    <div class="submission-gate">
+        <h2>CED Knowledge Exchange</h2>
+        <p>Submit your theoretical data for peer review and PI approval.</p>
+        <form action="mailto:aaradhyajain@example.com" method="post" enctype="text/plain">
+            <input type="text" name="name" placeholder="Name / Institution" required>
+            <input type="text" name="field" placeholder="Field of Study (e.g., Topology, Finance, Physics)" required>
+            <textarea name="submission" rows="8" placeholder="Enter your theoretical abstract or mathematical proof here..." required></textarea>
+            <button type="submit">SUBMIT FOR REVIEW</button>
+        </form>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Aaradhya Jain | CED | The Jain Archive
+</footer>
+
+</body>
+</html>
